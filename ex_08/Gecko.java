@@ -105,8 +105,8 @@ public class Gecko {
       this.say("Sorry " + gecko.getName() + ", I'm too tired to go out tonight.");
       gecko.say("Ho that's too bad, another time then!");
     } else {
-      this.say("I'm going to drink with" + gecko.getName());
-      gecko.say("I'm going to drink with" + this.name);
+      this.say("I'm going to drink with " + gecko.getName() + "!");
+      gecko.say("I'm going to drink with " + this.name + "!");
 
       this.setEnergy(this.getEnergy() -30);
       gecko.setEnergy(gecko.getEnergy() -30);
