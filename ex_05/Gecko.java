@@ -26,7 +26,7 @@ public class Gecko {
     return age;
   }
 
-  public void setAge() {
+  public void setAge(int age) {
     this.age = age;
   }
 
