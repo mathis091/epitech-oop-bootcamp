@@ -101,9 +101,12 @@ public class Gecko {
     if (gecko.getEnergy() < 30 && this.energy < 30) {
       this.say("Not today!");
       gecko.say("Not today!");
-    } else if (gecko.getEnergy() < 30 || this.energy < 30) {
+    } else if (this.energy < 30) {
       this.say("Sorry " + gecko.getName() + ", I'm too tired to go out tonight.");
-      gecko.say("Ho that's too bad, another time then!");
+      gecko.say("Oh! That's too bad, another time then!");
+    } else if (gecko.getEnergy() < 30) {
+      gecko.say("Sorry " + this.name + ", I'm too tired to go out tonight.");
+      this.say("Oh! That's too bad, another time then!");
     } else {
       this.say("I'm going to drink with " + gecko.getName() + "!");
       gecko.say("I'm going to drink with " + this.name + "!");
