@@ -28,4 +28,27 @@ public class Astronaut {
   public String getDestination() {
     return this.destination;
   }
+
+  public void sentence() {
+    if (this.destination == null) {
+      System.out.println(this.name + ": I may have done nothing, but I have " + this.snacks + " Mars to eat at least!");
+      }
+    }
+
+  public void doActions() {
+    System.out.println(this.name + ": Nothing to do.");
+    sentence();
+  }
+
+  public void doActions(planet.Mars planet) {
+    System.out.println(this.name + ": Started a mission!");
+    this.destination = planet.getLandingSite();
+    sentence();
+  }
+
+  public void doActions(chocolate.Mars chocolate) {
+    System.out.println(this.name + ": Thanks for this Mars number " + chocolate.getId());
+    this.snacks += 1;
+    sentence();
+  }
 }
