@@ -1,3 +1,6 @@
+import chocolate.*;
+import planet.*;
+
 import java.util.List;
 import java.util.ArrayList;
 
@@ -42,6 +45,28 @@ public class Team {
         }
       }
       System.out.println(sentence);
+    }
+  }
+
+   public void doActions() {
+    System.out.println(this.name + ": Nothing to do.");
+  }
+
+  public void doActions(planet.Mars planet) {
+    for (Astronaut member : members) {
+      member.doActions(planet);
+    }
+  }
+
+  public void doActions(chocolate.Mars chocolate) {
+    for (Astronaut member : members) {
+      member.doActions(chocolate);
+    }
+  }
+
+  public void doActions(planet.moon.Phobos moon) {
+    for (Astronaut member : members) {
+      member.doActions(moon);
     }
   }
 }

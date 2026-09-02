@@ -54,4 +54,10 @@ public class Astronaut {
     this.snacks += 1;
     sentence();
   }
+
+  public void doActions(planet.moon.Phobos moon) {
+    System.out.println(this.name + ": Started a mission!");
+    this.destination = moon.getLandingSite();
+    sentence();
+  }
 }
