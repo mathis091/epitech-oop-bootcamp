@@ -1,3 +1,6 @@
+import chocolate.*
+import planet.*
+
 public class Astronaut {
   private String name;
   private int snacks = 0;
