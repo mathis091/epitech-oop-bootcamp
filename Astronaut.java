@@ -1,5 +1,5 @@
-import chocolate.*
-import planet.*
+import chocolate.*;
+import planet.*;
 
 public class Astronaut {
   private String name;
