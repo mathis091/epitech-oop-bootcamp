@@ -1,4 +1,4 @@
-package planet.moono;
+package planet.moon;
 import planet.Mars;
 
 public class Phobos {
@@ -6,14 +6,13 @@ public class Phobos {
   private String landingSite;
 
   public Phobos(planet.Mars mars, String landingSite) {
-    this.mars = mars;
-    this.landingSite = landingSite;
-    
-    System.out.println("Phobos placed in orbit.");
-  }
-
-  public Phobos() {
-    System.out.println("No planet given.");
+    if (mars instanceof planet.Mars) {
+      this.mars = mars;
+      this.landingSite = landingSite;
+      System.out.println("Phobos placed in orbit.");
+    } else {
+      System.out.println("No planet given.");
+    }
   }
 
   public planet.Mars getMars() {
