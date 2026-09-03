@@ -16,16 +16,16 @@ public class Animal {
     this.legs = legs;
     this.type = type;
 
-    this.numberOfAnimals++;
+    numberOfAnimals++;
     switch(type) {
       case Type.MAMMAL:
-        this.numberOfMammals++;
+        numberOfMammals++;
         break;
       case Type.FISH:
-        this.numberOfFish++;
+        numberOfFish++;
         break;
       case Type.BIRD:
-        this.numberOfBirds++;
+        numberOfBirds++;
         break;
     }
     
@@ -50,11 +50,11 @@ public class Animal {
 
   public static int getNumberOfAnimals() {
     if (numberOfAnimals > 2) {
-      System.out.println("There are currently " + numberOfAnimals + " animals in our world." );
+      System.out.println("There are currently " + numberOfAnimals + " animals in our world.");
     } else if (numberOfAnimals == 1) {
       System.out.println("There is currently 1 animal in our world.");
     } else if (numberOfAnimals == 0) {
-      System.out.println("There are currently 0 animals in our world");
+      System.out.println("There are currently 0 animals in our world.");
     }
 
     return(numberOfAnimals);
@@ -62,11 +62,11 @@ public class Animal {
 
   public static int getNumberOfMammals() {
     if (numberOfMammals >= 2) {
-      System.out.println("There are currently " + numberOfMammals + " mammals in our world." );
+      System.out.println("There are currently " + numberOfMammals + " mammals in our world.");
     } else if (numberOfMammals == 1) {
       System.out.println("There is currently 1 mammal in our world.");
     } else if (numberOfMammals == 0) {
-      System.out.println("There are currently 0 mammals in our world");
+      System.out.println("There are currently 0 mammals in our world.");
     }
 
     return(numberOfMammals);
@@ -78,7 +78,7 @@ public class Animal {
     } else if (numberOfFish == 1) {
       System.out.println("There is currently 1 fish in our world.");
     } else if (numberOfFish == 0) {
-      System.out.println("There are currently 0 fish in our world");
+      System.out.println("There are currently 0 fish in our world.");
     }
 
     return(numberOfFish);
@@ -90,7 +90,7 @@ public class Animal {
     } else if (numberOfBirds == 1) {
       System.out.println("There is currently 1 bird in our world.");
     } else if (numberOfBirds == 0) {
-      System.out.println("There are currently 0 birds in our world");
+      System.out.println("There are currently 0 birds in our world.");
     }
 
     return(numberOfBirds);
