@@ -8,7 +8,6 @@ public class GreatWhite extends Shark {
     if (animal == this) {
       return false;
     } else if (animal instanceof Canary) {
-      System.out.println(name + ": Next time you try to give me that to eat, I'll eat you instead.");
       return false;
     } else {
       return true;
@@ -21,7 +20,11 @@ public class GreatWhite extends Shark {
       System.out.println(this.name + " ate a " + animal.getType() + " named " + animal.getName() + ".");
       this.smellBlood(false);
     } else {
-      System.out.println(this.name + ": It's not worth my time.");
+      if (animal instanceof Canary) {
+        System.out.println(name + ": Next time you try to give me that to eat, I'll eat you instead.");
+      } else {
+        System.out.println(this.name + ": It's not worth my time.");
+      }
     }
 
     if (animal instanceof Shark) {
