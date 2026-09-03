@@ -19,12 +19,13 @@ public class Shark extends Animal {
   }
 
   public boolean canEat(Animal animal) {
+    System.out.println("It should not come here");
     return animal != this;
   }
 
   public void eat(Animal animal) {
     if (canEat(animal) == true) {
-      System.out.println(this.name + ": ate a " + animal.getType() + "named" + animal.getName() + ".");
+      System.out.println(this.name + " ate a " + animal.getType() + " named " + animal.getName() + ".");
       this.frenzy = false;
     } else {
       System.out.println(this.name + ": It's not worth my time.");
