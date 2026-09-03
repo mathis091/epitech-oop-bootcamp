@@ -1,8 +1,9 @@
 public class Cat extends Animal {
-  private String color = "grey";
+  private String color;
 
   public Cat(String name) {
     super(name, 4, Animal.Type.MAMMAL);
+    this.color = "grey";
     System.out.println(this.name + ": MEEEOOWWWW");
   }
 
