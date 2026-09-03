@@ -17,6 +17,6 @@ public class Cat extends Animal {
   }
 
   public void meow() {
-    System.out.println(name + " the " + color + "kitty is meowing.");
+    System.out.println(name + " the " + color + " kitty is meowing.");
   }
 }
