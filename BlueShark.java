@@ -8,7 +8,6 @@ public class BlueShark extends Shark {
     if (animal != this && animal.getType().equals("fish")) {
       return true;
     } else {
-      System.out.println(animal.getType());
       return false;
     }
   }
