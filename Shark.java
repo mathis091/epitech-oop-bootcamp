@@ -19,7 +19,6 @@ public class Shark extends Animal {
   }
 
   public boolean canEat(Animal animal) {
-    System.out.println("It should not come here");
     return animal != this;
   }
 
