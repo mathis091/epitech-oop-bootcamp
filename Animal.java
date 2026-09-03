@@ -1,7 +1,7 @@
 public class Animal {
-  private String name;
-  private int legs;
-  private Type type;
+  protected String name;
+  protected int legs;
+  protected Type type;
   private static int numberOfAnimals = 0;
   private static int numberOfMammals = 0;
   private static int numberOfFish = 0;
