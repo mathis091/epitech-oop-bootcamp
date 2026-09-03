@@ -48,52 +48,52 @@ public class Animal {
     this.name = name;
   }
 
-  public int getNumberOfAnimals() {
-    if (this.numberOfAnimals > 2) {
-      System.out.println("There are currently " + this.numberOfAnimals + " animals in our world." );
-    } else if (this.numberOfAnimals == 1) {
+  public static int getNumberOfAnimals() {
+    if (numberOfAnimals > 2) {
+      System.out.println("There are currently " + numberOfAnimals + " animals in our world." );
+    } else if (numberOfAnimals == 1) {
       System.out.println("There is currently 1 animal in our world.");
-    } else if (this.numberOfAnimals == 0) {
+    } else if (numberOfAnimals == 0) {
       System.out.println("There are currently 0 animals in our world");
     }
 
-    return(this.numberOfAnimals);
+    return(numberOfAnimals);
   }
 
-  public int getNumberOfMammals() {
-    if (this.numberOfMammals >= 2) {
-      System.out.println("There are currently " + this.numberOfMammals + " mammals in our world." );
-    } else if (this.numberOfMammals == 1) {
+  public static int getNumberOfMammals() {
+    if (numberOfMammals >= 2) {
+      System.out.println("There are currently " + numberOfMammals + " mammals in our world." );
+    } else if (numberOfMammals == 1) {
       System.out.println("There is currently 1 mammal in our world.");
-    } else if (this.numberOfMammals == 0) {
+    } else if (numberOfMammals == 0) {
       System.out.println("There are currently 0 mammals in our world");
     }
 
-    return(this.numberOfMammals);
+    return(numberOfMammals);
   }
 
-  public int getNumberOfFish() {
-    if (this.numberOfFish >= 2) {
-      System.out.println("There are currently " + this.numberOfFish + " fish in our world." );
-    } else if (this.numberOfFish == 1) {
+  public static int getNumberOfFish() {
+    if (numberOfFish >= 2) {
+      System.out.println("There are currently " + numberOfFish + " fish in our world." );
+    } else if (numberOfFish == 1) {
       System.out.println("There is currently 1 fish in our world.");
-    } else if (this.numberOfFish == 0) {
+    } else if (numberOfFish == 0) {
       System.out.println("There are currently 0 fish in our world");
     }
 
-    return(this.numberOfFish);
+    return(numberOfFish);
   }
 
-  public int getNumberOfBirds() {
-    if (this.numberOfBirds >= 2) {
-      System.out.println("There are currently " + this.numberOfBirds + " birds in our world." );
-    } else if (this.numberOfBirds == 1) {
+  public static int getNumberOfBirds() {
+    if (numberOfBirds >= 2) {
+      System.out.println("There are currently " + numberOfBirds + " birds in our world." );
+    } else if (numberOfBirds == 1) {
       System.out.println("There is currently 1 bird in our world.");
-    } else if (this.numberOfBirds == 0) {
+    } else if (numberOfBirds == 0) {
       System.out.println("There are currently 0 birds in our world");
     }
 
-    return(this.numberOfBirds);
+    return(numberOfBirds);
   }
 
 }
