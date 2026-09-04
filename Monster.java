@@ -11,7 +11,7 @@ abstract class Monster extends Unit {
   }
 
   public int getApcost() {
-    return this.ap;
+    return this.apcost;
   }
 
   @Override
@@ -30,14 +30,14 @@ abstract class Monster extends Unit {
       return false;
     }
 
-    if (this.moveCloseTo(fighter) == false) {
+    if (this.getCloseTarget() != fighter) {
       System.out.println(this.name + ": I'm too far away from " + fighter.getName() + ".");
       return false;
     } else {
       if (this.apcost <= this.ap) {
-        this.apcost -= this.ap;
+        this.ap -= this.apcost;
+        System.out.println(this.name + " attacks " + fighter.getName() + ".");
         fighter.receiveDamage(this.damage);
-        System.out.println(this.name + " attacks" + fighter.getName() + ".");
         return true;
       } else {
         return false;
