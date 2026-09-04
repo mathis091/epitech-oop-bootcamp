@@ -1,6 +1,6 @@
 public class PlasmaRifle extends Weapon {
   public PlasmaRifle() {
-    super("Plasma Rifle", 21, 5, false);
+    super("Plasma Rifle", 5, 21, false);
   }
 
   @Override

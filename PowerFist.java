@@ -1,6 +1,6 @@
 public class PowerFist extends Weapon {
   public PowerFist() {
-    super("Power Fist", 21, 5, false);
+    super("Power Fist", 8, 50, false);
   }
 
   @Override
