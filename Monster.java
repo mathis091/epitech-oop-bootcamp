@@ -18,7 +18,7 @@ abstract class Monster extends Unit {
   public boolean equip(Weapon weapon) {
     if (isAlive() == true) {
       System.out.println("Monsters are proud and fight with their own bodies.");
-      return true;
+      return false;
     } else {
       return false;
     }
