@@ -51,15 +51,13 @@ abstract class Unit implements Fighter {
       return false;
     }
 
-    if (this.name == fighter.getName()) {
+    if (fighter == null || fighter == this || getCloseTarget() == fighter) {
       return false;
-    } else if (fighter == this.closeTarget) {
-      return false;
-    } else {
-      System.out.println(this.name + " is moving closer to " + fighter.getName() + ".");
-      this.closeTarget = fighter;
-      return true;
     }
+    
+    System.out.println(this.name + " is moving closer to " + fighter.getName() + ".");
+    this.closeTarget = fighter;
+    return true;
   }
 
   @Override
