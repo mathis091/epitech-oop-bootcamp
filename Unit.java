@@ -57,6 +57,7 @@ abstract class Unit implements Fighter {
       return false;
     } else {
       System.out.println(this.name + " is moving closer to " + fighter.getName() + ".");
+      this.closeTarget = fighter;
       return true;
     }
   }
