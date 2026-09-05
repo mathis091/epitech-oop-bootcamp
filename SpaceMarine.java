@@ -50,7 +50,29 @@ abstract class SpaceMarine extends Unit {
         return false;
       }
     }
+  }
 
+  @Override
+  public boolean moveCloseTo(Fighter fighter) {
+    if (isAlive() == false) {
+      return false;
+    }
 
+    if (fighter == null || fighter == this || getCloseTarget() == fighter || this.weapon.isMelee() == false) {
+      return false;
+    }
+    
+    System.out.println(this.name + " is moving closer to " + fighter.getName() + ".");
+    this.closeTarget = fighter;
+    return true;
+  }
+
+  @Override
+  public void recoverAP() {
+    if (this.ap + 9 > 50) {
+      this.ap = 50;
+    } else {
+      this.ap += 9;
+    }
   }
 }
