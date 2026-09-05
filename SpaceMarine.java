@@ -24,7 +24,7 @@ abstract class SpaceMarine extends Unit {
     } else {
       this.weapon = weapon;
       equipedWeapons.add(weapon);
-      System.out.println(this.name + " has been equipped with a " + weapon.getName());
+      System.out.println(this.name + " has been equipped with a " + weapon.getName() + ".");
       return true;
     }
   }
@@ -43,8 +43,8 @@ abstract class SpaceMarine extends Unit {
       if (this.weapon.getApcost() <= this.ap) {
         this.ap -= this.weapon.getApcost();
         System.out.println(this.name + " attacks " + fighter.getName() + " with a " + this.weapon.getName() + ".");
-        fighter.receiveDamage(this.weapon.getDamage());
         this.weapon.attack();
+        fighter.receiveDamage(this.weapon.getDamage());
         return true;
       } else {
         return false;
@@ -58,7 +58,7 @@ abstract class SpaceMarine extends Unit {
       return false;
     }
 
-    if (fighter == null || fighter == this || getCloseTarget() == fighter || this.weapon.isMelee() == false) {
+    if (fighter == null || fighter == this || getCloseTarget() == fighter || this.weapon == null || this.weapon.isMelee() == false) {
       return false;
     }
     
