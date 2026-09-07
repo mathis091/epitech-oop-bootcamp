@@ -1,7 +1,4 @@
 public class Mage extends Character {
-  protected String name;
-
-
   public Mage(String name) {
     super(name, "Mage");
 
@@ -20,5 +17,25 @@ public class Mage extends Character {
     if (weapon.equals("magic") || weapon.equals("wand")) {
       System.out.println(this.getName() + ": Feel the power of my " + weapon + "!");
     }
+  }
+
+  @Override
+  public void moveRight() {
+    System.out.println(this.name + ": moves right furtively.");
+  }
+
+  @Override
+  public void moveLeft() {
+    System.out.println(this.name + ": moves left furtively.");
+  }
+
+  @Override 
+  public void moveForward() {
+    System.out.println(this.name + ": moves forward furtively.");
+  }
+
+  @Override
+  public void moveBack() {
+    System.out.println(this.name + ": moves back furtively.");
   }
 }
