@@ -5,7 +5,7 @@ public abstract class Character implements Movable {
   protected int strength = 2;
   protected int wit = 2;
 
-  private final String RPGClass;
+  protected final String RPGClass;
 
   public Character(String name, String RPGClass) {
     this.name = name;
@@ -32,7 +32,7 @@ public abstract class Character implements Movable {
     return this.wit;
   }
 
-  public String GetRPGClass() {
+  public String getRPGClass() {
     return this.RPGClass;
   }
 
