@@ -12,9 +12,8 @@ public class Warrior extends Character {
 
   @Override
   public void attack(String weapon) {
-    super.attack(weapon);
-
     if (weapon.equals("hammer") || weapon.equals("sword")) {
+      super.attack(weapon);
       System.out.println(this.getName() + ": I'll crush you with my " + weapon + "!");
     }
   }

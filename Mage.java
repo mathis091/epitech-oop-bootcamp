@@ -12,9 +12,8 @@ public class Mage extends Character {
 
   @Override
   public void attack(String weapon) {
-    super.attack(weapon);
-
     if (weapon.equals("magic") || weapon.equals("wand")) {
+      super.attack(weapon);
       System.out.println(this.getName() + ": Feel the power of my " + weapon + "!");
     }
   }
