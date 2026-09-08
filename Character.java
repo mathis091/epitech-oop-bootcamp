@@ -1,15 +1,22 @@
-public abstract class Character implements Movable {
+public abstract class Character implements Movable, Comparable<Character> {
   protected String name;
   protected int life = 50;
   protected int agility = 2;
   protected int strength = 2;
   protected int wit = 2;
+  protected int capacity = 0;
 
   protected final String RPGClass;
 
   public Character(String name, String RPGClass) {
     this.name = name;
     this.RPGClass = RPGClass;
+  }
+
+  public Character(String name, String RPGClass, int capacity) {
+    this.name = name;
+    this.RPGClass = RPGClass;
+    this.capacity = capacity;
   }
 
   public String getName() {
@@ -34,6 +41,10 @@ public abstract class Character implements Movable {
 
   public String getRPGClass() {
     return this.RPGClass;
+  }
+
+  public int getCapacity() {
+    return this.capacity;
   }
 
   public void attack(String weapon) {
@@ -62,5 +73,27 @@ public abstract class Character implements Movable {
 
   public final void unsheathe() {
     System.out.println(this.name + ": unsheathes his weapon.");
+  }
+
+  @Override
+  public int compareTo(Character other) {
+    if (other != this) {
+      if (other.getRPGClass() == this.getRPGClass()) {
+        return Integer.compare(this.getCapacity(), other.getCapacity());
+      } else if (this.getRPGClass() == "Mage" && other.getRPGClass() == "Warrior") {
+        if (this.getCapacity() % other.getCapacity() == 0) {
+          return 1;
+        } else {
+          return -1;
+        }
+      } else if (this.getRPGClass() == "Warrior" && other.getRPGClass() == "Mage") {
+        if (this.getCapacity() % other.getCapacity() == 0) {
+          return 1;
+        } else {
+          return -1;
+        }
+      }
+    }
+    return 0;
   }
 }
