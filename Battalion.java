@@ -11,5 +11,26 @@ public class Battalion {
         for (Character character : characters) {
             System.out.println(character.getName());
         }
-    }    
+    }
+
+    public boolean fight() {
+        if (characters.size() < 2) {
+            return false;
+        }
+
+        Character a = characters.get(0);
+        Character b = characters.get(1);
+
+        int result = a.compareTo(b);
+
+        if (result > 0) {
+            characters.remove(b);
+        } else if (result < 0) {
+            characters.remove(a);
+        } else {
+            characters.remove(a);
+            characters.remove(b);
+        }
+        return true;
+    }
   }
