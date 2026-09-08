@@ -81,10 +81,10 @@ public abstract class Character implements Movable, Comparable<Character> {
       if (other.getRPGClass() == this.getRPGClass()) {
         return Integer.compare(this.getCapacity(), other.getCapacity());
       } else if (this.getRPGClass() == "Mage" && other.getRPGClass() == "Warrior") {
-        if (this.getCapacity() % other.getCapacity() == 0) {
-          return 1;
-        } else {
+        if (other.getCapacity() % this.getCapacity() == 0) {
           return -1;
+        } else {
+          return 1;
         }
       } else if (this.getRPGClass() == "Warrior" && other.getRPGClass() == "Mage") {
         if (this.getCapacity() % other.getCapacity() == 0) {
