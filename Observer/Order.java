@@ -6,7 +6,7 @@ public class Order implements Observable {
   private String position;
   private String destination;
   private int timeBeforeArrival;
-  private List<Observable> observers = new ArrayList<>();
+  private List<Observer> observers = new ArrayList<>();
 
   public String getPosition() {
     return this.position;
@@ -24,5 +24,24 @@ public class Order implements Observable {
     this.position = position;
     this.destination = destination;
     this.timeBeforeArrival = timeBeforeArrival;
+
+    this.notifyObservers();
+  }
+
+  @Override
+  public void addObserver(Observer observer) {
+    this.observers.add(observer);
+  }
+
+  @Override 
+  public boolean notifyObservers() {
+    if (this.observers.isEmpty()) {
+      return false;
+    }
+    
+    for (Observer observer : this.observers) {
+      observer.update(this);
+    }
+    return true;
   }
 }
