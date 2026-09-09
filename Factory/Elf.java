@@ -4,7 +4,7 @@ import java.util.*;
 
 public class Elf {
   private Toy toy;
-  private List<GiftPaper> papers;
+  private List<GiftPaper> papers = new ArrayList<>();
   private Factory factory;
 
   public Elf(Factory factory) {
@@ -35,7 +35,7 @@ public class Elf {
 
   public GiftPaper pack() {
     if (this.toy == null) {
-      System.out.println("I dont't have any toy, but hey at least it's paper!");
+      System.out.println("I don't have any toy, but hey at least it's paper!");
     }
 
     if (papers.isEmpty()) {
